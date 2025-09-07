@@ -253,10 +253,10 @@ self.addEventListener('install', (event) => {
       
 
       await cache.addAll([
-        "/PLEASE/izbran.html",
-        "/PLEASE/index.html",
-        "/PLEASE/cash.html",
-        "/PLEASE/script.js",
+        "/fork/izbran.html",
+        "/fork/index.html",
+        "/fork/cash.html",
+        "/fork/script.js",
       ]);
       
 
